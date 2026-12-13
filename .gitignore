@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & Notebooks
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Large raw datasets (~95 MB each; download separately into "Retail dataset/")
+Retail dataset/DataCoSupplyChainDataset.csv
+Retail dataset/tokenized_access_logs.csv
+
+# Generated staging artifacts & trained binaries (rebuilt by scripts 1 & 2)
+staging_data/
+
+# Large generated fact table (rebuilt by scripts 3 & 4)
+powerbi_star_schema/Fact_Supply_Chain_Orders.csv
+
+# Local batch scoring inputs
+new_orders_input.xlsx
+new_orders_input.csv

@@ -1,0 +1,15 @@
+Record_Type,Estimator_Name,Feature_Name,Best_Validation_AUC,Test_Accuracy_Pct,Test_F1_Pct,Feature_Importance_Pct
+AutoML_Classifier_Leaderboard,LGBM,All Features,0.7483,69.91,67.08,
+AutoML_Classifier_Leaderboard,RF,All Features,0.7353,,,
+AutoML_Classifier_Leaderboard,EXTRA_TREE,All Features,0.7405,,,
+Feature_Importance,LGBM,Shipping Mode,,,,1.22
+Feature_Importance,LGBM,Market,,,,0.39
+Feature_Importance,LGBM,Order Region,,,,10.46
+Feature_Importance,LGBM,Customer Segment,,,,8.12
+Feature_Importance,LGBM,Department Name,,,,3.65
+Feature_Importance,LGBM,Days for shipment (scheduled),,,,1.64
+Feature_Importance,LGBM,Order Item Quantity,,,,5.05
+Feature_Importance,LGBM,Order Item Discount Rate,,,,22.85
+Feature_Importance,LGBM,Sales,,,,21.7
+Feature_Importance,LGBM,Order_Month,,,,22.03
+Feature_Importance,LGBM,Is_Weekend_Order,,,,2.91

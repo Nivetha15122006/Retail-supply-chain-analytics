@@ -1,0 +1,70 @@
+Market_Region_Key,Market,Order_Region,Order_Country,Customer_Segment
+Pacific Asia_Southeast Asia_Consumer,Pacific Asia,Southeast Asia,Indonesia,Consumer
+Pacific Asia_South Asia_Consumer,Pacific Asia,South Asia,India,Consumer
+Pacific Asia_Oceania_Home Office,Pacific Asia,Oceania,Australia,Home Office
+Pacific Asia_Oceania_Corporate,Pacific Asia,Oceania,Australia,Corporate
+Pacific Asia_Oceania_Consumer,Pacific Asia,Oceania,Australia,Consumer
+Pacific Asia_Eastern Asia_Home Office,Pacific Asia,Eastern Asia,China,Home Office
+Pacific Asia_Eastern Asia_Corporate,Pacific Asia,Eastern Asia,China,Corporate
+Pacific Asia_Southeast Asia_Corporate,Pacific Asia,Southeast Asia,Indonesia,Corporate
+Pacific Asia_South Asia_Corporate,Pacific Asia,South Asia,India,Corporate
+Pacific Asia_Eastern Asia_Consumer,Pacific Asia,Eastern Asia,China,Consumer
+Pacific Asia_Southeast Asia_Home Office,Pacific Asia,Southeast Asia,Singapur,Home Office
+Pacific Asia_South Asia_Home Office,Pacific Asia,South Asia,India,Home Office
+Pacific Asia_West Asia_Home Office,Pacific Asia,West Asia,Turquía,Home Office
+USCA_West of USA _Home Office,USCA,West of USA ,Estados Unidos,Home Office
+USCA_US Center _Home Office,USCA,US Center ,Estados Unidos,Home Office
+Africa_West Africa_Home Office,Africa,West Africa,Nigeria,Home Office
+Africa_Central Africa_Home Office,Africa,Central Africa,República Democrática del Congo,Home Office
+Africa_North Africa_Home Office,Africa,North Africa,Marruecos,Home Office
+Europe_Western Europe_Home Office,Europe,Western Europe,Alemania,Home Office
+Europe_Northern Europe_Home Office,Europe,Northern Europe,Reino Unido,Home Office
+LATAM_Central America_Home Office,LATAM,Central America,Guatemala,Home Office
+LATAM_Caribbean_Home Office,LATAM,Caribbean,República Dominicana,Home Office
+LATAM_South America_Home Office,LATAM,South America,Venezuela,Home Office
+LATAM_South America_Consumer,LATAM,South America,Uruguay,Consumer
+LATAM_Caribbean_Consumer,LATAM,Caribbean,Cuba,Consumer
+LATAM_Central America_Consumer,LATAM,Central America,México,Consumer
+Africa_Central Africa_Consumer,Africa,Central Africa,Angola,Consumer
+Africa_North Africa_Consumer,Africa,North Africa,Sudán,Consumer
+Africa_East Africa_Consumer,Africa,East Africa,Somalia,Consumer
+Africa_West Africa_Consumer,Africa,West Africa,Costa de Marfil,Consumer
+Europe_Southern Europe_Consumer,Europe,Southern Europe,Italia,Consumer
+Europe_Western Europe_Consumer,Europe,Western Europe,Alemania,Consumer
+Europe_Northern Europe_Consumer,Europe,Northern Europe,Reino Unido,Consumer
+USCA_US Center _Consumer,USCA,US Center ,Estados Unidos,Consumer
+USCA_West of USA _Consumer,USCA,West of USA ,Estados Unidos,Consumer
+USCA_East of USA_Consumer,USCA,East of USA,Estados Unidos,Consumer
+USCA_Canada_Consumer,USCA,Canada,Canada,Consumer
+Africa_Southern Africa_Consumer,Africa,Southern Africa,SudAfrica,Consumer
+Pacific Asia_West Asia_Corporate,Pacific Asia,West Asia,Turquía,Corporate
+Pacific Asia_Central Asia_Corporate,Pacific Asia,Central Asia,Kazajistán,Corporate
+Europe_Eastern Europe_Consumer,Europe,Eastern Europe,Ucrania,Consumer
+LATAM_Central America_Corporate,LATAM,Central America,México,Corporate
+LATAM_South America_Corporate,LATAM,South America,Colombia,Corporate
+LATAM_Caribbean_Corporate,LATAM,Caribbean,República Dominicana,Corporate
+USCA_East of USA_Home Office,USCA,East of USA,Estados Unidos,Home Office
+USCA_South of  USA _Home Office,USCA,South of  USA ,Estados Unidos,Home Office
+Africa_Southern Africa_Home Office,Africa,Southern Africa,SudAfrica,Home Office
+Europe_Eastern Europe_Home Office,Europe,Eastern Europe,Rumania,Home Office
+Europe_Southern Europe_Home Office,Europe,Southern Europe,Italia,Home Office
+Pacific Asia_West Asia_Consumer,Pacific Asia,West Asia,Irak,Consumer
+Africa_East Africa_Home Office,Africa,East Africa,Uganda,Home Office
+Pacific Asia_Central Asia_Consumer,Pacific Asia,Central Asia,Uzbekistán,Consumer
+USCA_South of  USA _Consumer,USCA,South of  USA ,Estados Unidos,Consumer
+Africa_Southern Africa_Corporate,Africa,Southern Africa,SudAfrica,Corporate
+Africa_North Africa_Corporate,Africa,North Africa,Egipto,Corporate
+Europe_Northern Europe_Corporate,Europe,Northern Europe,Reino Unido,Corporate
+Europe_Eastern Europe_Corporate,Europe,Eastern Europe,Ucrania,Corporate
+Europe_Southern Europe_Corporate,Europe,Southern Europe,Italia,Corporate
+Europe_Western Europe_Corporate,Europe,Western Europe,Francia,Corporate
+USCA_South of  USA _Corporate,USCA,South of  USA ,Estados Unidos,Corporate
+USCA_US Center _Corporate,USCA,US Center ,Estados Unidos,Corporate
+USCA_East of USA_Corporate,USCA,East of USA,Estados Unidos,Corporate
+USCA_West of USA _Corporate,USCA,West of USA ,Estados Unidos,Corporate
+USCA_Canada_Corporate,USCA,Canada,Canada,Corporate
+Africa_Central Africa_Corporate,Africa,Central Africa,Camerún,Corporate
+Africa_East Africa_Corporate,Africa,East Africa,Somalia,Corporate
+Africa_West Africa_Corporate,Africa,West Africa,Nigeria,Corporate
+Pacific Asia_Central Asia_Home Office,Pacific Asia,Central Asia,Kazajistán,Home Office
+USCA_Canada_Home Office,USCA,Canada,Canada,Home Office
